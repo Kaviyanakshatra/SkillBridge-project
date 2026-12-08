@@ -1,0 +1,185 @@
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #17133b, #21194f);
+    color: #ffffff;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+.sidebar-brand {
+    text-align: center;
+    padding-bottom: 35px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brand-icon {
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.sidebar-brand h2 {
+    font-size: 25px;
+    margin: 0;
+    color: #ffffff;
+}
+
+.sidebar-brand h2 span {
+    color: #a78bfa;
+}
+
+.sidebar-brand p {
+    color: #b8b2d9;
+    font-size: 12px;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 35px;
+    flex: 1;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    color: #c9c3e8;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+.sidebar-link span {
+    width: 22px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    background: linear-gradient(135deg, #7555e8, #8b5cf6);
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.25);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.sidebar-logout {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 16px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #d8d2f0;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-bottom: 25px;
+    transition: all 0.2s ease;
+}
+
+.sidebar-logout:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.sidebar-logout span {
+    font-size: 18px;
+}
+
+.sidebar-motivation {
+    background: linear-gradient(135deg, #33256b, #49318c);
+    padding: 18px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.motivation-rocket {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.sidebar-motivation h3 {
+    color: #ffffff;
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.sidebar-motivation p {
+    color: #d0c7f5;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 8px 0 0;
+}
+
+/* Responsive Sidebar */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 210px;
+        padding: 22px 13px;
+    }
+
+    .sidebar-link {
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 650px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .sidebar-brand {
+        padding-bottom: 18px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-top: 18px;
+        gap: 8px;
+    }
+
+    .sidebar-link {
+        flex: 1 1 42%;
+        justify-content: center;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .sidebar-bottom {
+        margin-top: 18px;
+    }
+
+    .sidebar-logout {
+        margin-bottom: 15px;
+    }
+
+    .sidebar-motivation {
+        display: none;
+    }
+}

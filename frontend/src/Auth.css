@@ -1,0 +1,86 @@
+.auth-container {
+  min-height: 100vh;
+  background: #f4f6fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  flex-wrap: wrap;
+}
+
+.auth-card {
+  background: white;
+  width: 350px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h2 {
+  color: #263c8c;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #d5d9e5;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.auth-card input:focus {
+  outline: none;
+  border-color: #263c8c;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 12px;
+  background: #263c8c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.auth-card button:hover {
+  background: #1b2d70;
+}
+.auth-page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  padding: 35px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.welcome-section {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.welcome-section h1 {
+  color: #263c8c;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.welcome-section p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
