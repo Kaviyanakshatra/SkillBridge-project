@@ -14,7 +14,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/students")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://skillbridge-project-production.up.railway.app"
+})
 public class StudentController {
     private final StudentService s1;
         //constuctor
